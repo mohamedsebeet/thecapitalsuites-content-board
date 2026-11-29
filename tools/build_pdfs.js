@@ -11,6 +11,7 @@ const JOBS = [
   ['plan-dormira.html', 'اعتماد-ميزانية-حملة-دورميرا.pdf', 'doc'],
   ['plan-nov.html', 'خطة-الحملات-نوفمبر.pdf', 'doc'],
   ['decks/media-nov.html', 'الميديا-بلان-نوفمبر.pdf', 'deck'],
+  ['decks/weeks-compare-nov.html', 'مقارنة-أسابيع-نوفمبر-الأربعة.pdf', 'deck'],
   ['decks/weekly-nov4.html', 'تقرير-الحملات-الأسبوع-الرابع-نوفمبر.pdf', 'deck'],
   ['decks/weekly-nov3.html', 'تقرير-الحملات-الأسبوع-الثالث-نوفمبر.pdf', 'deck'],
   ['decks/weekly-nov.html', 'تقرير-الحملات-أول-أسبوعين-نوفمبر.pdf', 'deck'],
